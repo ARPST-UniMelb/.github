@@ -17,7 +17,7 @@ This organisation currently includes datasets and code developments in *Topic 4 
 
 ## Overview - *Stage 5* Developments
 Five core repositories are developed:
-1. **[PISP.jl](https://github.com/ARPST-UniMelb/PISP.jl)**: A data parser to parse public data of AEMO's Integrated System Plan (ISP) into an interoperable format for power system studies.
+1. **[ParseISP.jl](https://github.com/ARPST-UniMelb/ParseISP.jl)**: A data parser to parse public data of AEMO's Integrated System Plan (ISP) into an interoperable format for power system studies.
 2. **[PRASNEM.jl](https://github.com/ARPST-UniMelb/PRASNEM.jl)**:
 An adequacy framework to enable high-speed, NEM-wide time-sequential operational runs accounting for random unplanned outages using [PRAS](https://github.com/NREL/PRAS).
 3. **[SiennaNEM.jl](https://github.com/ARPST-UniMelb/SiennaNEM.jl)**: An operability framework for sequential and time-coupled modelling framework for operational assessments of the NEM using [Sienna](https://github.com/NREL-Sienna).
